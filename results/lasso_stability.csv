@@ -1,0 +1,615 @@
+,selection_freq,mean_sign
+unknown Clostridiales [meta_mOTU_v2_7553],1.0,1.0
+Fusobacterium nucleatum s. animalis [ref_mOTU_v2_0776],1.0,1.0
+Parvimonas micra [ref_mOTU_v2_1145],1.0,1.0
+unknown Clostridiales [meta_mOTU_v2_7707],1.0,1.0
+unknown Dialister [meta_mOTU_v2_5867],1.0,1.0
+unknown Clostridiales [meta_mOTU_v2_6105],1.0,1.0
+unknown Firmicutes [meta_mOTU_v2_6091],1.0,1.0
+Bacteroides fragilis [ref_mOTU_v2_0286],1.0,1.0
+Gemella morbillorum [ref_mOTU_v2_4513],1.0,1.0
+unknown Clostridium [meta_mOTU_v2_5413],1.0,-1.0
+unknown Porphyromonas [meta_mOTU_v2_7656],1.0,1.0
+Actinomyces viscosus [ref_mOTU_v2_1444],1.0,-1.0
+Clostridium sp. CAG:440 [meta_mOTU_v2_5389],0.99,-0.99
+Ruminococcus sp. CAG:177 [meta_mOTU_v2_6664],0.99,0.99
+unknown Ruminococcaceae [meta_mOTU_v2_7652],0.98,0.98
+Streptococcus salivarius [ref_mOTU_v2_0199],0.98,-0.98
+Peptostreptococcus stomatis [ref_mOTU_v2_4614],0.96,0.96
+Clostridium sp. CAG:306 [meta_mOTU_v2_5698],0.96,-0.96
+Streptococcus sp. [ref_mOTU_v2_0416],0.95,0.95
+unknown Anaerotruncus [meta_mOTU_v2_6835],0.94,0.94
+Veillonella parvula [ref_mOTU_v2_1042],0.94,0.94
+unknown Clostridiales [meta_mOTU_v2_6602],0.92,-0.92
+unknown Clostridiales [meta_mOTU_v2_6107],0.91,-0.91
+unknown Clostridium [meta_mOTU_v2_5505],0.91,-0.91
+Acidaminococcus intestini [ref_mOTU_v2_0391],0.9,0.9
+Clostridium symbiosum [ref_mOTU_v2_1475],0.9,0.9
+unknown Alistipes [meta_mOTU_v2_5423],0.9,0.9
+unknown Clostridiales [meta_mOTU_v2_7302],0.89,-0.89
+Streptococcus oralis [ref_mOTU_v2_0146],0.88,0.88
+Streptococcus sanguinis [ref_mOTU_v2_0279],0.87,-0.87
+unknown Clostridium [meta_mOTU_v2_7530],0.86,-0.86
+unknown Clostridiales [meta_mOTU_v2_7600],0.85,-0.85
+unknown Prevotella [meta_mOTU_v2_7342],0.82,0.82
+Faecalicoccus pleomorphus [ref_mOTU_v2_2178],0.81,0.81
+Lactobacillus salivarius [ref_mOTU_v2_0125],0.8,0.8
+Anaerostipes hadrus [ref_mOTU_v2_1309],0.8,-0.8
+unknown Bacteroidales [meta_mOTU_v2_7313],0.76,0.76
+Turicibacter sanguinis [ref_mOTU_v2_1493],0.76,0.76
+Solobacterium moorei [ref_mOTU_v2_0531],0.76,0.76
+unknown Clostridiales [meta_mOTU_v2_5362],0.75,-0.75
+Hungatella hathewayi [ref_mOTU_v2_0882],0.71,0.71
+unknown Oscillibacter [meta_mOTU_v2_6438],0.7,0.7
+unknown Clostridiales [meta_mOTU_v2_5880],0.7,-0.7
+Bacteroides coprocola [ref_mOTU_v2_4312],0.69,0.69
+unknown Clostridiales [meta_mOTU_v2_5653],0.69,0.69
+unknown Clostridiales [meta_mOTU_v2_6049],0.69,-0.69
+unknown Prevotella [meta_mOTU_v2_5668],0.68,0.68
+unknown Clostridiales [meta_mOTU_v2_7156],0.67,0.67
+Eubacterium ventriosum [ref_mOTU_v2_4204],0.67,-0.67
+Azospirillum sp. CAG:239 [meta_mOTU_v2_5386],0.67,0.67
+Bacteroides caccae [ref_mOTU_v2_1382],0.67,0.67
+Methanobrevibacter smithii [ref_mOTU_v2_1384],0.66,0.66
+Blautia wexlerae [ref_mOTU_v2_0466],0.65,-0.65
+Blautia producta [ref_mOTU_v2_4020],0.64,-0.64
+unknown Peptostreptococcaceae [meta_mOTU_v2_7331],0.63,-0.63
+unknown Clostridiales [meta_mOTU_v2_6629],0.63,-0.63
+unknown Firmicutes [meta_mOTU_v2_7746],0.62,-0.62
+unknown Clostridium [meta_mOTU_v2_5561],0.62,0.62
+Streptococcus vestibularis [ref_mOTU_v2_0198],0.59,-0.59
+unknown Clostridiales [meta_mOTU_v2_6525],0.57,0.57
+Streptococcus sp. [ref_mOTU_v2_0650],0.56,-0.56
+unknown Clostridiales [meta_mOTU_v2_7784],0.52,0.52
+unknown Clostridiales [meta_mOTU_v2_6700],0.52,-0.52
+Bifidobacterium catenulatum/kashiwanohense [ref_mOTU_v2_0633],0.51,-0.51
+Megasphaera micronuciformis [ref_mOTU_v2_4840],0.51,0.51
+Ruminococcus torques [ref_mOTU_v2_1376],0.5,0.5
+Clostridium clostridioforme [ref_mOTU_v2_0979],0.5,0.5
+Dialister invisus [meta_mOTU_v2_6402],0.48,0.48
+Alistipes onderdonkii [ref_mOTU_v2_0775],0.46,0.46
+Roseburia sp. CAG:182 [meta_mOTU_v2_6334],0.45,0.45
+unknown Clostridiales [meta_mOTU_v2_6275],0.44,0.44
+unknown Clostridiales [meta_mOTU_v2_6929],0.41,0.41
+Bifidobacterium adolescentis [ref_mOTU_v2_1156],0.4,-0.4
+Blautia sp. KLE 1732 [ref_mOTU_v2_0859],0.38,-0.38
+Phascolarctobacterium sp. [ref_mOTU_v2_2805],0.37,0.37
+unknown Clostridiales [meta_mOTU_v2_5511],0.36,0.36
+unknown Clostridiales [meta_mOTU_v2_6791],0.36,0.36
+Clostridium paraputrificum [ref_mOTU_v2_2890],0.36,0.36
+unknown cellular organisms [meta_mOTU_v2_6934],0.36,0.36
+unknown Clostridiales [meta_mOTU_v2_6699],0.35,0.35
+Holdemanella biformis [meta_mOTU_v2_7329],0.35,-0.35
+unknown Clostridiales [meta_mOTU_v2_6134],0.34,-0.34
+Roseburia intestinalis [ref_mOTU_v2_1427],0.33,-0.33
+unknown Oscillibacter [meta_mOTU_v2_5845],0.33,0.33
+unknown Bacteroidales [meta_mOTU_v2_5329],0.33,0.33
+Oscillibacter sp. 57_20 [meta_mOTU_v2_5351],0.32,-0.32
+Clostridium sp. CAG:273 [meta_mOTU_v2_5681],0.32,-0.32
+unknown Clostridiales [meta_mOTU_v2_7323],0.32,-0.32
+Eubacterium siraeum [ref_mOTU_v2_1387],0.32,0.32
+Clostridium boltae/clostridioforme [ref_mOTU_v2_0886],0.32,0.32
+Azospirillum sp. 51_20 [meta_mOTU_v2_5652],0.31,-0.31
+Bacteroides fragilis [ref_mOTU_v2_0287],0.31,0.31
+unknown Ruminococcus [meta_mOTU_v2_6152],0.31,0.31
+bacterium LF-3 [ref_mOTU_v2_3608],0.31,-0.31
+unknown Clostridiales [meta_mOTU_v2_7158],0.31,-0.31
+unknown Clostridiales [meta_mOTU_v2_6819],0.31,0.31
+unknown Lentisphaerae [meta_mOTU_v2_6979],0.3,-0.3
+Clostridium sp. CAG:568 [meta_mOTU_v2_5729],0.3,0.3
+unknown Clostridiales [meta_mOTU_v2_5466],0.3,-0.3
+unknown Clostridiales [meta_mOTU_v2_7157],0.29,-0.29
+Parabacteroides johnsonii [ref_mOTU_v2_5296],0.29,-0.29
+Flavonifractor plautii [ref_mOTU_v2_1377],0.28,0.28
+cand. Alistipes marseilloanorexicus [ref_mOTU_v2_2553],0.28,0.28
+Atopobium parvulum [ref_mOTU_v2_0741],0.28,0.28
+unknown Clostridiales [meta_mOTU_v2_7186],0.27,-0.27
+Granulicatella adiacens [ref_mOTU_v2_4659],0.26,0.26
+unknown Ruminococcus [meta_mOTU_v2_7476],0.26,0.26
+unknown Faecalibacterium [meta_mOTU_v2_7718],0.25,-0.25
+unknown Clostridiales [meta_mOTU_v2_6632],0.25,-0.25
+unknown Peptostreptococcaceae [meta_mOTU_v2_5742],0.25,0.25
+Bifidobacterium animalis [ref_mOTU_v2_0183],0.25,-0.25
+Sutterella sp. CAG:351 [meta_mOTU_v2_7305],0.25,-0.25
+unknown Clostridiales Family XIII. Incertae Sedis [meta_mOTU_v2_6192],0.25,0.25
+Clostridium spiroforme [ref_mOTU_v2_4235],0.25,-0.25
+Coprococcus catus [ref_mOTU_v2_4874],0.25,0.25
+Eggerthella sp. CAG:298 [meta_mOTU_v2_5975],0.24,-0.24
+Bacteroides dorei/vulgatus [ref_mOTU_v2_0898],0.24,0.24
+Roseburia hominis [ref_mOTU_v2_4572],0.24,-0.24
+uncultured Clostridium sp. [meta_mOTU_v2_6381],0.22,-0.22
+unknown Prevotella [meta_mOTU_v2_7016],0.22,0.22
+unknown Clostridiales [meta_mOTU_v2_5961],0.22,-0.22
+unknown Faecalibacterium [meta_mOTU_v2_5815],0.22,-0.22
+unknown Bacteroidales [meta_mOTU_v2_5375],0.22,0.22
+Actinomyces sp. [ref_mOTU_v2_0430],0.22,0.22
+unknown Ruminococcus [meta_mOTU_v2_5392],0.21,-0.21
+Ruminococcus bicirculans [ref_mOTU_v2_2358],0.21,-0.21
+Anaerotruncus colihominis [ref_mOTU_v2_0884],0.21,0.21
+unknown Clostridiales [meta_mOTU_v2_5978],0.21,-0.21
+unknown Atopobiaceae [meta_mOTU_v2_6458],0.2,0.2
+Bifidobacterium bifidum [ref_mOTU_v2_0786],0.2,-0.2
+unknown Clostridiales [meta_mOTU_v2_5442],0.19,-0.19
+Eubacterium sp. CAG:38 [meta_mOTU_v2_7668],0.19,-0.19
+Bacteroides xylanisolvens [ref_mOTU_v2_1072],0.19,-0.19
+unknown Clostridium [meta_mOTU_v2_6877],0.19,-0.19
+Gemella sanguinis [ref_mOTU_v2_1151],0.19,-0.19
+unknown Clostridiales [meta_mOTU_v2_7192],0.18,0.18
+unknown Clostridiales [meta_mOTU_v2_7782],0.17,-0.17
+Anaeromassilibacillus sp. An200 [meta_mOTU_v2_6051],0.17,-0.17
+unknown Ruminococcaceae [meta_mOTU_v2_6789],0.17,0.17
+unknown Bacteroidales [meta_mOTU_v2_5520],0.16,0.16
+Clostridium sp. CAG:230 [meta_mOTU_v2_7788],0.16,-0.16
+Clostridium sp. JCC [ref_mOTU_v2_3353],0.16,0.16
+Streptococcus oralis [ref_mOTU_v2_0072],0.16,0.16
+Streptococcus thermophilus [ref_mOTU_v2_0219],0.16,-0.16
+unknown Tyzzerella [meta_mOTU_v2_5947],0.16,0.16
+Erysipelotrichaceae sp. [ref_mOTU_v2_0885],0.16,0.16
+Ruminococcus sp. CAG:177 [meta_mOTU_v2_5453],0.16,-0.16
+Barnesiella intestinihominis [ref_mOTU_v2_4880],0.16,0.16
+unknown Clostridiales [meta_mOTU_v2_7173],0.15,-0.15
+unknown Clostridiales [meta_mOTU_v2_6044],0.15,0.15
+Bacteroides massiliensis [ref_mOTU_v2_0455],0.15,-0.15
+Bacteroides fragilis/ovatus [ref_mOTU_v2_1073],0.14,-0.14
+unknown Clostridiales [meta_mOTU_v2_6009],0.14,0.14
+unknown Azospirillum [meta_mOTU_v2_7737],0.14,-0.14
+Atopobium rimae [ref_mOTU_v2_4485],0.13,0.13
+unknown Ruminococcaceae [meta_mOTU_v2_6174],0.13,0.13
+unknown Clostridiales [meta_mOTU_v2_7735],0.12,0.12
+unknown Clostridiales [meta_mOTU_v2_7317],0.12,-0.12
+unknown Butyricicoccus [meta_mOTU_v2_5800],0.12,-0.12
+unknown Clostridiales [meta_mOTU_v2_5347],0.12,-0.12
+Prevotella sp. CAG:279 [meta_mOTU_v2_6938],0.11,0.11
+uncultured Clostridium sp. [meta_mOTU_v2_5907],0.11,-0.11
+Eggerthella lenta [ref_mOTU_v2_0642],0.11,-0.11
+unknown Clostridiales [meta_mOTU_v2_6716],0.11,-0.11
+Alistipes senegalensis [ref_mOTU_v2_1594],0.1,-0.1
+unknown Clostridiales [meta_mOTU_v2_7356],0.1,-0.1
+Enterobacteriaceae sp. [ref_mOTU_v2_0036],0.1,0.1
+unknown Clostridiales [meta_mOTU_v2_5417],0.1,-0.1
+unknown Dehalococcoidales [meta_mOTU_v2_7432],0.09,-0.09
+Dielma fastidiosa [ref_mOTU_v2_0138],0.09,0.09
+Subdoligranulum sp. 4_3_54A2FAA [ref_mOTU_v2_4738],0.09,0.09
+Porphyromonas uenonis [ref_mOTU_v2_4616],0.09,0.09
+Butyricicoccus sp. BB10 [meta_mOTU_v2_5734],0.09,-0.09
+Intestinimonas butyriciproducens [ref_mOTU_v2_2968],0.09,0.09
+unknown Ruminococcaceae [meta_mOTU_v2_6905],0.09,-0.09
+unknown Pasteurellaceae [meta_mOTU_v2_6543],0.09,-0.09
+Streptococcus oralis [ref_mOTU_v2_2963],0.09,-0.09
+unknown Clostridium [meta_mOTU_v2_5983],0.08,-0.08
+unknown Clostridium [meta_mOTU_v2_7721],0.08,0.08
+unknown Clostridium [meta_mOTU_v2_6883],0.08,-0.08
+unknown Tyzzerella [meta_mOTU_v2_7425],0.08,0.08
+Enterococcus faecium [ref_mOTU_v2_0372],0.08,-0.08
+unknown Clostridiales [meta_mOTU_v2_6233],0.08,0.08
+uncultured Eubacterium sp. [meta_mOTU_v2_6201],0.08,-0.08
+unknown Synergistaceae [meta_mOTU_v2_6989],0.07,-0.07
+unknown Clostridiales [meta_mOTU_v2_6787],0.07,-0.07
+unknown Erysipelotrichaceae [meta_mOTU_v2_7790],0.07,0.07
+unknown Clostridium [meta_mOTU_v2_5915],0.07,0.07
+unknown Clostridiales [meta_mOTU_v2_7643],0.07,0.07
+unknown Clostridiales [meta_mOTU_v2_5517],0.07,0.07
+Enorma massiliensis [ref_mOTU_v2_1824],0.06,0.06
+unknown Clostridiales [meta_mOTU_v2_5540],0.06,-0.06
+Lactobacillus casei/paracasei [ref_mOTU_v2_0226],0.06,-0.06
+Lactobacillus fermentum [ref_mOTU_v2_1050],0.06,-0.06
+unknown Clostridiales [meta_mOTU_v2_7298],0.06,-0.06
+unknown Dehalococcoidales [meta_mOTU_v2_7373],0.06,-0.06
+unknown Clostridiales [meta_mOTU_v2_6371],0.06,0.06
+Subdoligranulum sp. CAG:314 [meta_mOTU_v2_6768],0.06,0.06
+unknown Clostridiales [meta_mOTU_v2_6484],0.06,-0.06
+Eubacterium sp. [ref_mOTU_v2_1395],0.06,-0.06
+Dorea longicatena [ref_mOTU_v2_4203],0.06,0.06
+Actinomyces sp. [ref_mOTU_v2_0377],0.05,-0.05
+Clostridium sp. CAG:288 [meta_mOTU_v2_6160],0.05,-0.05
+unknown Solobacterium [meta_mOTU_v2_7712],0.05,0.05
+unknown Eggerthellaceae [meta_mOTU_v2_6813],0.05,0.05
+unknown Eggerthella [meta_mOTU_v2_6998],0.05,-0.05
+unknown Clostridium [meta_mOTU_v2_6792],0.05,0.05
+Eubacterium ramulus [ref_mOTU_v2_2795],0.05,0.05
+unknown Clostridiales [meta_mOTU_v2_5339],0.05,-0.05
+Enterobacter sp. [ref_mOTU_v2_0267],0.05,-0.05
+Veillonella dispar [ref_mOTU_v2_4469],0.05,0.05
+unknown Clostridiales [meta_mOTU_v2_7682],0.05,-0.05
+Clostridium sp. 27_14 [meta_mOTU_v2_5718],0.05,-0.05
+Bacteroides faecis [ref_mOTU_v2_1706],0.05,0.05
+unknown Oscillibacter [meta_mOTU_v2_5944],0.05,0.05
+Senegalimassilia anaerobia [ref_mOTU_v2_1606],0.05,-0.05
+Streptococcus anginosus [ref_mOTU_v2_0004],0.04,-0.04
+Roseburia sp. CAG:309 [meta_mOTU_v2_6793],0.04,-0.04
+unknown Clostridiales [meta_mOTU_v2_6852],0.04,-0.04
+Bacteroides eggerthii [ref_mOTU_v2_1410],0.04,0.04
+Tyzzerella nexilis [ref_mOTU_v2_4366],0.04,0.04
+unknown Firmicutes [meta_mOTU_v2_6277],0.04,0.04
+Butyrivibrio sp. CAG:318 [meta_mOTU_v2_5702],0.04,-0.04
+Actinomyces graevenitzii [ref_mOTU_v2_1056],0.03,0.03
+unknown Clostridiales [meta_mOTU_v2_6416],0.03,-0.03
+unknown Clostridiales [meta_mOTU_v2_6832],0.03,0.03
+Fusobacterium periodonticum [ref_mOTU_v2_1402],0.03,0.03
+Clostridium saccharolyticum [ref_mOTU_v2_1380],0.03,-0.03
+unknown Clostridiales [meta_mOTU_v2_7066],0.03,0.03
+Bacteroides nordii [ref_mOTU_v2_0302],0.03,0.03
+Clostridium sp. AT4 [meta_mOTU_v2_7263],0.03,-0.03
+Clostridium sp. CAG:343 [meta_mOTU_v2_6218],0.03,-0.03
+Ruminococcus bromii [ref_mOTU_v2_4720],0.03,0.03
+Odoribacter splanchnicus [ref_mOTU_v2_4846],0.03,-0.03
+unknown Veillonella [meta_mOTU_v2_5811],0.03,0.03
+unknown Clostridiales [meta_mOTU_v2_5959],0.03,0.03
+unknown Clostridiales [meta_mOTU_v2_6028],0.03,-0.03
+Blautia obeum [ref_mOTU_v2_4202],0.03,-0.03
+unknown Dialister [meta_mOTU_v2_5337],0.03,0.03
+unknown Clostridiales [meta_mOTU_v2_5412],0.03,0.03
+Bacteroides salyersiae [ref_mOTU_v2_0458],0.02,0.02
+Citrobacter sp. [ref_mOTU_v2_0076],0.02,-0.02
+Streptococcus mutans [ref_mOTU_v2_0289],0.02,-0.02
+Streptococcus oralis [ref_mOTU_v2_0356],0.02,0.02
+unknown Firmicutes [meta_mOTU_v2_7689],0.02,0.02
+Clostridium sp. CAG:492 [meta_mOTU_v2_7568],0.02,-0.02
+Eubacterium sp. CAG:581 [meta_mOTU_v2_7088],0.02,-0.02
+unknown Clostridiales [meta_mOTU_v2_7097],0.02,0.02
+unknown Clostridiales [meta_mOTU_v2_7491],0.02,0.02
+unknown Butyricicoccus [meta_mOTU_v2_5437],0.02,-0.02
+unknown Clostridiales [meta_mOTU_v2_5641],0.02,0.02
+Lachnospiraceae bacterium 3_1_57FAA_CT1 [ref_mOTU_v2_0887],0.02,0.02
+Butyrivibrio crossotus [ref_mOTU_v2_4383],0.02,0.02
+unknown Clostridiales [meta_mOTU_v2_6088],0.02,-0.02
+Eubacterium dolichum [ref_mOTU_v2_4236],0.02,-0.02
+Coprococcus eutactus [ref_mOTU_v2_4210],0.02,0.02
+Holdemania massiliensis [ref_mOTU_v2_2557],0.02,0.02
+unknown Clostridiales [meta_mOTU_v2_6272],0.02,0.02
+Alistipes timonensis [ref_mOTU_v2_1593],0.02,0.02
+Alistipes finegoldii [ref_mOTU_v2_1481],0.02,0.02
+Dialister invisus [ref_mOTU_v2_4598],0.02,0.02
+Ruminococcus torques [ref_mOTU_v2_4718],0.02,-0.02
+Methanobrevibacter smithii [ref_mOTU_v2_1385],0.02,0.02
+unknown Eubacterium [meta_mOTU_v2_6509],0.02,-0.02
+unknown Clostridiales [meta_mOTU_v2_6823],0.02,-0.02
+Akkermansia muciniphila [ref_mOTU_v2_1301],0.02,0.02
+Anaerostipes caccae [ref_mOTU_v2_1381],0.02,-0.02
+unknown Clostridiales [meta_mOTU_v2_6926],0.02,0.02
+unknown Clostridium [meta_mOTU_v2_7253],0.02,0.02
+Streptococcus infantis/mitis [ref_mOTU_v2_0683],0.02,-0.02
+Klebsiella michiganensis/oxytoca [ref_mOTU_v2_0079],0.02,0.02
+unknown Clostridiales [meta_mOTU_v2_6036],0.02,0.02
+Streptococcus constellatus/intermedius [ref_mOTU_v2_0143],0.02,0.02
+unknown Pasteurellaceae [meta_mOTU_v2_7650],0.01,0.01
+unknown Anaeromassilibacillus [meta_mOTU_v2_5656],0.01,-0.01
+Holdemanella biformis [meta_mOTU_v2_7589],0.01,0.01
+Dorea formicigenerans [ref_mOTU_v2_0973],0.01,0.01
+Alloscardovia omnicolens [ref_mOTU_v2_0446],0.01,-0.01
+Veillonella atypica [ref_mOTU_v2_0561],0.01,0.01
+-1,0.01,-0.01
+unknown Clostridiales [meta_mOTU_v2_7769],0.01,-0.01
+Sutterella wadsworthensis [ref_mOTU_v2_4889],0.01,-0.01
+Paraprevotella clara [ref_mOTU_v2_4942],0.01,0.01
+Bacteroides clarus [ref_mOTU_v2_4945],0.01,0.01
+unknown Ruminococcaceae [meta_mOTU_v2_7012],0.01,-0.01
+Staphylococcus sp. CAG:324 [meta_mOTU_v2_6946],0.01,-0.01
+unknown Clostridiales [meta_mOTU_v2_7093],0.01,0.01
+unknown Clostridiales [meta_mOTU_v2_7795],0.01,-0.01
+Coriobacteriaceae sp. [ref_mOTU_v2_0881],0.01,0.01
+unknown Clostridiales [meta_mOTU_v2_6760],0.01,0.01
+Holdemania filiformis [ref_mOTU_v2_4459],0.01,-0.01
+Bacteroidales sp. [ref_mOTU_v2_1074],0.01,0.01
+unknown Faecalibacterium [meta_mOTU_v2_5779],0.01,-0.01
+unknown Clostridiales [meta_mOTU_v2_6511],0.01,-0.01
+unknown Clostridiales [meta_mOTU_v2_6561],0.01,0.01
+Porphyromonadaceae sp. [ref_mOTU_v2_1091],0.01,0.01
+Bilophila wadsworthia [ref_mOTU_v2_1149],0.01,0.01
+unknown Clostridiales [meta_mOTU_v2_6807],0.01,0.01
+Dialister sp. CAG:357 [meta_mOTU_v2_6815],0.01,-0.01
+unknown Clostridiales [meta_mOTU_v2_6808],0.01,-0.01
+unknown Clostridium [meta_mOTU_v2_6117],0.01,-0.01
+unknown Clostridiales [meta_mOTU_v2_6316],0.01,-0.01
+Eggerthella sp. CAG:368 [meta_mOTU_v2_6312],0.01,0.01
+Actinomyces sp. HPA0247 [ref_mOTU_v2_2506],0.01,-0.01
+Streptococcus sp. HPH0090 [ref_mOTU_v2_2507],0.01,0.01
+unknown Faecalibacterium [meta_mOTU_v2_6452],0.01,-0.01
+Dorea longicatena [ref_mOTU_v2_2893],0.01,0.01
+Alistipes obesi [ref_mOTU_v2_1825],0.01,-0.01
+unknown Clostridiales [meta_mOTU_v2_5820],0.01,-0.01
+Eubacterium hallii [ref_mOTU_v2_4207],0.01,-0.01
+Bacteroides intestinalis [ref_mOTU_v2_4321],0.01,-0.01
+Ruminococcus callidus [ref_mOTU_v2_4209],0.01,-0.01
+unknown Clostridiales [meta_mOTU_v2_5991],0.01,0.01
+butyrate-producing bacterium SS3/4 [ref_mOTU_v2_3825],0.01,-0.01
+Eubacterium eligens [ref_mOTU_v2_4389],0.01,-0.01
+unknown Clostridiales [meta_mOTU_v2_6190],0.01,-0.01
+Eubacterium sp. CAG:156 [meta_mOTU_v2_7325],0.01,-0.01
+unknown Clostridiales [meta_mOTU_v2_5904],0.01,0.01
+unknown Clostridiales [meta_mOTU_v2_5849],0.01,-0.01
+Faecalibacterium prausnitzii [meta_mOTU_v2_7154],0.01,-0.01
+unknown Clostridia [meta_mOTU_v2_5309],0.01,-0.01
+unknown Clostridiales [meta_mOTU_v2_5341],0.01,-0.01
+unknown Coprococcus [meta_mOTU_v2_5379],0.01,0.01
+Eubacterium limosum [ref_mOTU_v2_5122],0.01,0.01
+unknown Burkholderiales [meta_mOTU_v2_7434],0.01,-0.01
+unknown Clostridiales [meta_mOTU_v2_7415],0.01,-0.01
+Enterobacter sp. [ref_mOTU_v2_0265],0.01,0.01
+unknown Firmicutes [meta_mOTU_v2_7361],0.01,-0.01
+Bacteroides stercoris [ref_mOTU_v2_0275],0.01,0.01
+unknown Clostridiales [meta_mOTU_v2_7630],0.01,-0.01
+Enterococcus faecalis [ref_mOTU_v2_0116],0.01,0.01
+Bifidobacterium longum [ref_mOTU_v2_0150],0.01,-0.01
+Bifidobacterium dentium [ref_mOTU_v2_0631],0.0,0.0
+Fusobacterium nucleatum s. polymorphum [ref_mOTU_v2_0131],0.0,0.0
+Streptococcus parasanguinis [ref_mOTU_v2_0144],0.0,0.0
+Streptococcus sp. HSISM1 [ref_mOTU_v2_0145],0.0,0.0
+Klebsiella sp. [ref_mOTU_v2_0160],0.0,0.0
+Lactobacillus delbrueckii [ref_mOTU_v2_0181],0.0,0.0
+Lactococcus lactis [ref_mOTU_v2_0182],0.0,0.0
+Ruminococcus gnavus [ref_mOTU_v2_0280],0.0,0.0
+Ruminococcus lactaris [ref_mOTU_v2_0281],0.0,0.0
+unknown Ruminococcaceae [meta_mOTU_v2_7593],0.0,0.0
+Bifidobacterium pseudocatenulatum [ref_mOTU_v2_0632],0.0,0.0
+Clostridium innocuum [ref_mOTU_v2_0643],0.0,0.0
+Streptococcus salivarius [ref_mOTU_v2_0656],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7337],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7355],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7371],0.0,0.0
+Clostridium sp. CAG:448 [meta_mOTU_v2_7377],0.0,0.0
+unknown Ruminococcaceae [meta_mOTU_v2_7401],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7430],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7440],0.0,0.0
+Eubacterium sp. CAG:202 [meta_mOTU_v2_7449],0.0,0.0
+Clostridium sp. CAG:217 [meta_mOTU_v2_7451],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7455],0.0,0.0
+Actinomyces sp. [ref_mOTU_v2_5209],0.0,0.0
+Streptococcus sp. F0442 [ref_mOTU_v2_5298],0.0,0.0
+unknown Ruminococcaceae [meta_mOTU_v2_5330],0.0,0.0
+Mailhella massiliensis [meta_mOTU_v2_5632],0.0,0.0
+unknown Streptococcus [meta_mOTU_v2_5642],0.0,0.0
+Lactobacillus gasseri [ref_mOTU_v2_0725],0.0,0.0
+Sutterella wadsworthensis [ref_mOTU_v2_0767],0.0,0.0
+Oscillibacter sp. KLE 1728 [ref_mOTU_v2_0858],0.0,0.0
+Clostridium sp. KLE 1755 [ref_mOTU_v2_0860],0.0,0.0
+Clostridium scindens [ref_mOTU_v2_0883],0.0,0.0
+Clostridiales sp. [ref_mOTU_v2_0888],0.0,0.0
+Clostridiales bacterium 41_21_two_genomes [meta_mOTU_v2_5482],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5513],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5514],0.0,0.0
+unknown Firmicutes [meta_mOTU_v2_5525],0.0,0.0
+unknown Prevotella [meta_mOTU_v2_5555],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5569],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5583],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5603],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7590],0.0,0.0
+Streptococcus anginosus [ref_mOTU_v2_0005],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7800],0.0,0.0
+unknown Clostridium [meta_mOTU_v2_7645],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5397],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5411],0.0,0.0
+unknown Eubacterium [meta_mOTU_v2_5463],0.0,0.0
+uncultured Eubacterium sp. [meta_mOTU_v2_5477],0.0,0.0
+Bacteroides cellulosilyticus/timonensis [ref_mOTU_v2_0692],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7527],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7531],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7541],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7546],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7561],0.0,0.0
+unknown Roseburia [meta_mOTU_v2_7567],0.0,0.0
+unknown Collinsella [meta_mOTU_v2_7573],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6197],0.0,0.0
+unknown Bacteroidales [meta_mOTU_v2_6217],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6249],0.0,0.0
+unknown Alistipes [meta_mOTU_v2_6252],0.0,0.0
+unknown candidatus Saccharibacteria [meta_mOTU_v2_6254],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6259],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6261],0.0,0.0
+unknown Dehalococcoidales [meta_mOTU_v2_6270],0.0,0.0
+Intestinibacter bartlettii [ref_mOTU_v2_4268],0.0,0.0
+Synergistes sp. 3_1_syn1 [ref_mOTU_v2_4289],0.0,0.0
+Coprococcus comes [ref_mOTU_v2_4313],0.0,0.0
+Blautia hydrogenotrophica [ref_mOTU_v2_4324],0.0,0.0
+Bacteroides plebeius [ref_mOTU_v2_4343],0.0,0.0
+unknown Bacteria [meta_mOTU_v2_6087],0.0,0.0
+Verrucomicrobia bacterium CAG:312_58_20 [meta_mOTU_v2_6090],0.0,0.0
+unknown Pseudoflavonifractor [meta_mOTU_v2_6108],0.0,0.0
+Adlercreutzia equolifaciens [ref_mOTU_v2_3198],0.0,0.0
+Alistipes inops [ref_mOTU_v2_3597],0.0,0.0
+Oscillibacter sp. ER4 [ref_mOTU_v2_3624],0.0,0.0
+Desulfovibrio piger [ref_mOTU_v2_4205],0.0,0.0
+Faecalibacterium prausnitzii [ref_mOTU_v2_4211],0.0,0.0
+Clostridium sp. L2-50 [ref_mOTU_v2_4212],0.0,0.0
+Clostridium leptum [ref_mOTU_v2_4234],0.0,0.0
+Alistipes putredinis [ref_mOTU_v2_4266],0.0,0.0
+unknown Clostridium [meta_mOTU_v2_6039],0.0,0.0
+unknown candidatus Saccharibacteria [meta_mOTU_v2_6046],0.0,0.0
+unknown Eggerthellales [meta_mOTU_v2_6052],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6054],0.0,0.0
+unknown Acetobacter [meta_mOTU_v2_6063],0.0,0.0
+unknown Alistipes [meta_mOTU_v2_6070],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6072],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6073],0.0,0.0
+unknown Ruminococcaceae [meta_mOTU_v2_6478],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6495],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5661],0.0,0.0
+Clostridium asparagiforme [ref_mOTU_v2_4394],0.0,0.0
+Holdemanella biformis [ref_mOTU_v2_4395],0.0,0.0
+Prevotella copri [ref_mOTU_v2_4448],0.0,0.0
+Clostridium celatum [ref_mOTU_v2_4460],0.0,0.0
+Ruminococcaceae bacterium D16 [ref_mOTU_v2_4480],0.0,0.0
+Merdibacter massiliensis [meta_mOTU_v2_6340],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6348],0.0,0.0
+Mycoplasma sp. CAG:472 [meta_mOTU_v2_6403],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6407],0.0,0.0
+Firmicutes bacterium ADurb.Bin467 [meta_mOTU_v2_6414],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6419],0.0,0.0
+candidatus Saccharibacteria oral taxon TM7x [meta_mOTU_v2_6424],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6475],0.0,0.0
+Streptococcus infantis [ref_mOTU_v2_1561],0.0,0.0
+Blautia producta [ref_mOTU_v2_1889],0.0,0.0
+Parabacteroides gordonii [ref_mOTU_v2_2090],0.0,0.0
+Clostridiales bacterium VE202-14 [ref_mOTU_v2_2689],0.0,0.0
+Clostridiales bacterium VE202-21 [ref_mOTU_v2_2690],0.0,0.0
+Phascolarctobacterium sp. [ref_mOTU_v2_2806],0.0,0.0
+unknown Firmicutes [meta_mOTU_v2_6331],0.0,0.0
+unknown Dehalococcoidales [meta_mOTU_v2_6336],0.0,0.0
+unknown Clostridium [meta_mOTU_v2_6285],0.0,0.0
+unknown Lactobacillales [meta_mOTU_v2_6288],0.0,0.0
+Rothia mucilaginosa [ref_mOTU_v2_1438],0.0,0.0
+Faecalitalea cylindroides [ref_mOTU_v2_1470],0.0,0.0
+Propionibacterium freudenreichii [ref_mOTU_v2_1477],0.0,0.0
+Porphyromonas asaccharolytica [ref_mOTU_v2_1517],0.0,0.0
+Streptococcus australis [ref_mOTU_v2_1524],0.0,0.0
+Streptococcus cristatus [ref_mOTU_v2_1525],0.0,0.0
+Lentisphaerae bacterium ADurb.Bin242 [meta_mOTU_v2_6522],0.0,0.0
+unknown Azospirillum [meta_mOTU_v2_6527],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6548],0.0,0.0
+unknown Ruminococcaceae [meta_mOTU_v2_6557],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6571],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6575],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6585],0.0,0.0
+unknown Lachnospiraceae [meta_mOTU_v2_6615],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5783],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5791],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5805],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5806],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5826],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6503],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6507],0.0,0.0
+unknown Prevotella [meta_mOTU_v2_6516],0.0,0.0
+Alistipes indistinctus [ref_mOTU_v2_4879],0.0,0.0
+Clostridium citroniae [ref_mOTU_v2_4882],0.0,0.0
+Collinsella tanakaei [ref_mOTU_v2_4884],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5669],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5712],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5735],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5741],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5745],0.0,0.0
+Oxalobacter formigenes [ref_mOTU_v2_4501],0.0,0.0
+Gemella haemolysans [ref_mOTU_v2_4512],0.0,0.0
+Roseburia inulinivorans [ref_mOTU_v2_4632],0.0,0.0
+Blautia obeum [ref_mOTU_v2_4719],0.0,0.0
+Lachnospiraceae bacterium 1_4_56FAA [ref_mOTU_v2_4723],0.0,0.0
+Erysipelotrichaceae sp. [ref_mOTU_v2_4724],0.0,0.0
+Alistipes shahii [ref_mOTU_v2_4873],0.0,0.0
+Faecalibacterium prausnitzii [ref_mOTU_v2_4875],0.0,0.0
+Eubacterium rectale [ref_mOTU_v2_1416],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6795],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6801],0.0,0.0
+candidatus Saccharibacteria oral taxon TM7x [meta_mOTU_v2_6803],0.0,0.0
+unknown Clostridium [meta_mOTU_v2_6816],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6834],0.0,0.0
+unknown Ruminococcaceae [meta_mOTU_v2_6850],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6856],0.0,0.0
+Parabacteroides merdae [ref_mOTU_v2_1378],0.0,0.0
+Faecalibacterium prausnitzii [ref_mOTU_v2_1379],0.0,0.0
+Collinsella aerofaciens [ref_mOTU_v2_1383],0.0,0.0
+Streptococcus gordonii [ref_mOTU_v2_1398],0.0,0.0
+Streptococcus sp. 2_1_36FAA [ref_mOTU_v2_1399],0.0,0.0
+Coprobacillus sp. [ref_mOTU_v2_1401],0.0,0.0
+Parasutterella excrementihominis [ref_mOTU_v2_1405],0.0,0.0
+Bacteroides finegoldii [ref_mOTU_v2_1409],0.0,0.0
+unknown Clostridium [meta_mOTU_v2_6741],0.0,0.0
+Clostridium sp. CAG:798 [meta_mOTU_v2_6742],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6751],0.0,0.0
+unknown Flavobacteriia [meta_mOTU_v2_6771],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6777],0.0,0.0
+Clostridium perfringens [ref_mOTU_v2_1117],0.0,0.0
+Mogibacterium timidum [ref_mOTU_v2_1136],0.0,0.0
+Bifidobacterium ruminantium [ref_mOTU_v2_1159],0.0,0.0
+unknown Faecalibacterium [meta_mOTU_v2_6631],0.0,0.0
+unknown Ruminococcaceae [meta_mOTU_v2_6652],0.0,0.0
+unknown Eubacterium [meta_mOTU_v2_6657],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6672],0.0,0.0
+Oscillibacter sp. 57_20 [meta_mOTU_v2_6676],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6686],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6721],0.0,0.0
+Roseburia sp. CAG:303 [meta_mOTU_v2_6722],0.0,0.0
+unknown Oscillibacter [meta_mOTU_v2_7111],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7124],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7130],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7138],0.0,0.0
+Eubacterium sp. CAG:274 [meta_mOTU_v2_7140],0.0,0.0
+unknown Faecalibacterium [meta_mOTU_v2_7143],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7148],0.0,0.0
+Streptococcus anginosus [ref_mOTU_v2_0687],0.0,0.0
+unknown Akkermansia [meta_mOTU_v2_7059],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7061],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7067],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7076],0.0,0.0
+unknown Firmicutes [meta_mOTU_v2_7081],0.0,0.0
+unknown Eggerthella [meta_mOTU_v2_7082],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7099],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7104],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6986],0.0,0.0
+unknown Acinetobacter [meta_mOTU_v2_7007],0.0,0.0
+unknown Massiliomicrobiota [meta_mOTU_v2_7010],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7014],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7018],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7031],0.0,0.0
+unknown Sutterellaceae [meta_mOTU_v2_7053],0.0,0.0
+Clostridium sp. CAG:167 [meta_mOTU_v2_7056],0.0,0.0
+unknown Pasteurellaceae [meta_mOTU_v2_6865],0.0,0.0
+Roseburia sp. 40_7 [meta_mOTU_v2_6875],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6885],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6891],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6916],0.0,0.0
+unknown Peptostreptococcaceae [meta_mOTU_v2_6922],0.0,0.0
+unknown Lachnospiraceae [meta_mOTU_v2_6937],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6975],0.0,0.0
+Slackia exigua [ref_mOTU_v2_0397],0.0,0.0
+Anaerococcus obesiensis/vaginalis [ref_mOTU_v2_0429],0.0,0.0
+Streptococcus mitis [ref_mOTU_v2_0031],0.0,0.0
+Streptococcus mitis [ref_mOTU_v2_0027],0.0,0.0
+Clostridium saccharogumia [ref_mOTU_v2_0473],0.0,0.0
+Megamonas funiformis/rupellensis [ref_mOTU_v2_0502],0.0,0.0
+unknown Firmicutes [meta_mOTU_v2_7760],0.0,0.0
+unknown Clostridium [meta_mOTU_v2_5331],0.0,0.0
+Veillonella sp. [ref_mOTU_v2_5068],0.0,0.0
+Coprococcus sp. [ref_mOTU_v2_0303],0.0,0.0
+Streptococcus anginosus [ref_mOTU_v2_0351],0.0,0.0
+Streptococcus intermedius [ref_mOTU_v2_0352],0.0,0.0
+Lactobacillus rhamnosus [ref_mOTU_v2_0048],0.0,0.0
+Haemophilus parainfluenzae [ref_mOTU_v2_0358],0.0,0.0
+Lactococcus lactis [ref_mOTU_v2_0371],0.0,0.0
+Leuconostoc mesenteroides [ref_mOTU_v2_0384],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7717],0.0,0.0
+unknown Clostridium [meta_mOTU_v2_7749],0.0,0.0
+unknown Mogibacterium [meta_mOTU_v2_7750],0.0,0.0
+Clostridium sp. CAG:433 [meta_mOTU_v2_7638],0.0,0.0
+Clostridium sp. CAG:138 [meta_mOTU_v2_7765],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7778],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7781],0.0,0.0
+Faecalibacterium prausnitzii [ref_mOTU_v2_4910],0.0,0.0
+Bacteroides thetaiotaomicron [ref_mOTU_v2_0897],0.0,0.0
+Bacteroides rodentium/uniformis [ref_mOTU_v2_0899],0.0,0.0
+Parabacteroides goldsteinii [ref_mOTU_v2_0901],0.0,0.0
+Phascolarctobacterium succinatutens [ref_mOTU_v2_0947],0.0,0.0
+Megasphaera sp. [ref_mOTU_v2_0965],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7149],0.0,0.0
+unknown Eubacterium [meta_mOTU_v2_7687],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7702],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5911],0.0,0.0
+unknown Bacilli [meta_mOTU_v2_5934],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5954],0.0,0.0
+Ruminococcus sp. CAG:254 [meta_mOTU_v2_5967],0.0,0.0
+unknown Desulfovibrio [meta_mOTU_v2_5993],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6000],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6013],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_6022],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7281],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7306],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7320],0.0,0.0
+Bacteroides sp. CAG:144 [meta_mOTU_v2_7324],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5843],0.0,0.0
+Oscillibacter sp. CAG:155 [meta_mOTU_v2_5868],0.0,0.0
+unknown Roseburia [meta_mOTU_v2_5883],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5894],0.0,0.0
+unknown Firmicutes [meta_mOTU_v2_7175],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7180],0.0,0.0
+Clostridium sp. CAG:302 [meta_mOTU_v2_7183],0.0,0.0
+Clostridium sp. CAG:226 [meta_mOTU_v2_7187],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7209],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7230],0.0,0.0
+unknown Ruminococcus [meta_mOTU_v2_7275],0.0,0.0
+Staphylococcus sp. CAG:324 [meta_mOTU_v2_7279],0.0,0.0
+unknown Roseburia [meta_mOTU_v2_5354],0.0,0.0
+unknown Anaeromassilibacillus [meta_mOTU_v2_5357],0.0,0.0
+Clostridium sp. CAG:127 [meta_mOTU_v2_5364],0.0,0.0
+unknown Eggerthellaceae [meta_mOTU_v2_5373],0.0,0.0
+unknown Clostridiaceae [meta_mOTU_v2_5382],0.0,0.0
+unknown Sutterellaceae [meta_mOTU_v2_5393],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_5396],0.0,0.0
+unknown Clostridiales [meta_mOTU_v2_7153],0.0,0.0
